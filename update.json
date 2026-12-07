@@ -1,7 +1,7 @@
 {
-  "versionCode": 140,
-  "versionName": "1.4.0",
-  "size": 19261144,
-  "notes": "v1.4.0：包体扩到18.4MB，新增2048岩石/水面/泥土贴图；3D地表三层纹理混色，山体岩石受光、河道压平成真实河岸与水面、水面波纹由贴图驱动",
-  "apk": "https://aka.doubaocdn.com/s/L72zuim6ck"
+  "versionCode": 150,
+  "versionName": "1.5.0",
+  "size": 11339947,
+  "notes": "真实贴图大地图：草地/林地/丘陵/岩坡/水面/城内地面全部换成实拍级贴图，主城与关隘换成插画建筑，河流连续成河，州域淡色分区与州界，森林成片树丛",
+  "apk": "https://aka.doubaocdn.com/s/NnIHbxMDDU"
 }
