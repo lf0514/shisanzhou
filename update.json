@@ -1,7 +1,7 @@
 {
-  "versionCode": 130,
-  "versionName": "1.3.0",
-  "size": 12498452,
-  "notes": "v1.3.0：3D 地图重做（连续坡面地形+法线光照+岩石苔藓+动态水面+树+城池方块）；切3D后自动读像素自检，画不出来自动回兼容，不再黑屏；兼容渲染提亮、格缝清晰、地块等级数字放大",
-  "apk": "https://aka.doubaocdn.com/s/zZLEUM6zad"
+  "versionCode": 140,
+  "versionName": "1.4.0",
+  "size": 19261144,
+  "notes": "v1.4.0：包体扩到18.4MB，新增2048岩石/水面/泥土贴图；3D地表三层纹理混色，山体岩石受光、河道压平成真实河岸与水面、水面波纹由贴图驱动",
+  "apk": "https://aka.doubaocdn.com/s/L72zuim6ck"
 }
