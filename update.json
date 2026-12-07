@@ -1,7 +1,7 @@
 {
-  "versionCode": 121,
-  "versionName": "1.2.1",
-  "size": 226641,
-  "notes": "修复：地图画布遮挡了顶部资源栏和底部导航（之前看起来只有地图）；地形聚拢与光照优化",
-  "apk": "https://aka.doubaocdn.com/s/yyaWmEKsGd"
+  "versionCode": 122,
+  "versionName": "1.2.2",
+  "size": 12494356,
+  "notes": "v1.2.2：修复黑屏（主循环异常中断导致地图不再重绘）；地块放大（视野0.56/相机17）；地表纹理、主城面板插画、开局主视觉；包体11.9MB",
+  "apk": "https://aka.doubaocdn.com/s/uPJc5MyeLA"
 }
